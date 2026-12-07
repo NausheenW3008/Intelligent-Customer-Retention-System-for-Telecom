@@ -42,18 +42,6 @@ Add the exact metrics and results here, for example:
 - F1-score
 - ROC-AUC
 
-| Algorithm | Accuracy | Precision | Recall | F1-score |
-|---|---:|---:|---:|---:|
-| Logistic Regression | Add result | Add result | Add result | Add result |
-| SVM | Add result | Add result | Add result | Add result |
-| Naive Bayes | Add result | Add result | Add result | Add result |
-| KNN | Add result | Add result | Add result | Add result |
-| Decision Tree | Add result | Add result | Add result | Add result |
-| Extra Trees | Add result | Add result | Add result | Add result |
-| AdaBoost | Add result | Add result | Add result | Add result |
-| Random Forest | Add result | Add result | Add result | Add result |
-
-*Replace this table with your actual results. Remove any metrics that you did not calculate.*
 
 ## Technologies Used
 - Python
@@ -72,7 +60,7 @@ Add the exact metrics and results here, for example:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/NausheenW3008/ML-projects.git
+   git clone [https://github.com/NausheenW3008/Intelligent-Customer-Retention-System-for-Telecom.git]
    ```
 2. Open the project notebook in Jupyter Notebook or Google Colab.
 3. Install the required libraries:
